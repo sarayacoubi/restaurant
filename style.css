@@ -1,0 +1,380 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playwrite+CU:wght@100..400&display=swap');
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+    transition: all 0.5s linear;
+    color: #fff;
+    text-transform: capitalize;
+   
+}
+a{
+    text-decoration:none;
+}
+li{
+    list-style:none;
+}
+body{
+    background-color: #1A1110;
+    font-family: "Lato", sans-serif;
+    position:relative;
+}
+
+.header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+    padding:2rem 4rem;
+    background-color:transparent;
+    z-index:1;
+}
+.navbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+.logo img{
+    width:80px;
+}
+.logo{
+    display:flex;
+    align-items:center;
+    gap:1rem;
+}
+.logo span{
+    font-size:2rem;
+    font-weight:800;
+}
+.nav-items{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:3rem;
+}
+.nav-link a{
+    font-size:1.2rem;
+    font-weight:400;
+    transition: 2s;
+}
+.nav-link a:hover{
+    text-decoration:overline orangered;
+}
+.home{
+    /* position:absolute; */
+    top:0;
+    left:0;
+    right:0;
+    height:100vh;
+    background-image:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.3)),url(img/bg.jpg);
+    background-position:center;
+    background-size:cover;
+     padding: 10rem 7rem;
+    z-index:-1;
+}
+.home h1{
+    font-size:2rem;
+}
+.home p{
+     font-family: "Playwrite CU", cursive;
+      font-size: 3.5em;
+      font-weight:700;
+    padding: 1.5% 0;
+}
+.btn{
+    background-color: orangered;
+    padding:1.5rem 3rem;
+    font-size:1.5rem;
+    border:none;
+    cursor:pointer;
+      border: 1px orangered solid
+}
+ .btn:hover{
+    background-color: transparent;
+  
+}
+.menu{
+    background-color: white;
+   
+}
+
+section{
+  padding:  3rem 5rem;
+}
+.section-title{
+    text-align:center;
+    color:orangered;
+    font-size:3rem;
+    text-transform:uppercase;
+    font-family:"Playwrite CU", cursive;
+    
+}
+.section-title span{
+    color: brown;
+     
+}
+.menu-container{
+    margin-top:4rem;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:2rem;
+}
+.menu-card{
+    border:1px orangered solid;
+    padding:3rem 2rem;
+    width:30%;
+    display:flex;
+    align-items:center;
+    flex-direction:column;
+    position:relative;
+    text-align:center;
+    border-radius:10px;
+  
+}
+.menu-card:hover img{
+    transform:scale(1.2);
+}
+.menu-title,
+.menu-description
+{
+    color:#1A1110;
+} 
+.menu-title{
+    margin-top:4rem;
+}
+.menu-description{
+margin-top:1rem;
+line-height:2rem;
+}
+.menu-img{
+    position:absolute;
+    top:-3rem;
+    width:150px;
+} 
+.menu-info{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+}
+.menu-prix{
+    color:  #1A1110;
+}
+.menu-btn{
+    background-color: orangered;
+    padding:7px 11px;
+    font-size:1.5rem;
+    border:1px orangered solid;
+    border-radius:10px;
+    cursor:pointer;
+   
+}
+.menu-btn:hover {
+    background-color:transparent;
+    color: orangered;
+   
+}
+.menu-btn:hover i{
+    background-color:transparent;
+    color: orangered;
+   
+}
+.about-container{
+    display:flex;
+    align-items:center;
+    gap:2rem;
+}
+.about-img{
+    width:40%;
+    height:400px;
+    position:relative;
+  
+}
+.about-img img{
+    position:absolute;
+      border:1px orangered solid;
+    border-radius:10px;
+   
+}
+.aboutImg-1{
+width:250px;
+
+top:0;
+left:0;
+}
+.aboutImg-2{
+    height:200px;
+    right:0;
+   
+    top:50px;
+}
+.aboutImg-3{
+    width:230px;
+    bottom:30px;
+}
+.aboutImg-4{
+    width:250px;
+    bottom:0;
+    right:0;
+}
+.about-img img:hover{
+    z-index:1;
+    transform:scale(1.3);
+}
+.about-content{
+    padding:3rem;
+    text-align:center;
+}
+.about-content h1{
+    font-size:3rem;
+    margin-bottom:1rem;
+}
+.about-content h1 span{
+    color: orangered;
+}
+.about-content p{
+    line-height:2rem;
+    margin-bottom:1rem;
+}
+.contact{
+    background-color: white;
+}
+form{
+    justify-self:center;
+    width:50%;
+    text-align:center;
+  
+   
+}
+form input,
+form textarea{
+    width:100%;
+    height:50px;
+    margin-bottom:.7rem;
+     border:1px orangered solid;
+     border-radius:10px;
+     background:transparent;
+     padding: 30px;
+     font-size:1rem;
+       color: #1A1110;
+}
+form button{
+  border-radius:10px;
+}
+form button:hover{
+    color:orangered;
+}
+footer{
+    padding:2rem;
+    text-align:center;
+}
+footer h1{
+    font-size:1rem;
+    margin-bottom:1rem;
+}
+footer .icons a {
+    background-color: orangered;
+    padding:0.6rem;
+    font-size:1rem;
+    margin-left:1rem;
+    border-radius:50%;
+    border:1px orangered solid;
+}
+footer .icons a:hover {
+    background-color:transparent;
+  
+}
+footer .icons a:hover i{
+  color: orangered;
+}
+.menu-icon{
+    font-size:2rem;
+    cursor:pointer;
+    display:none;
+}
+.menu-icon:hover i{
+    color:orangered;
+}
+.header.scrolled{
+    background-color: #000;
+    box-shadow: rgba(0,0,0,0.35) 0 5px 15px;
+}
+
+
+
+
+@media screen and (max-width:850px){
+    .nav-items{
+        display:none;
+    }
+    .menu-icon{
+        display:block;
+
+    }
+    .logo img{
+    width:60px;
+}
+.logo span{
+    font-size:1.5rem;
+    font-weight:800;
+}
+.home p{
+     font-family: "Playwrite CU", cursive;
+      font-size: 2.5em;
+      font-weight:700;
+    padding: 1.5% 0;
+}
+.btn{
+    background-color: orangered;
+    padding:1rem 1.5rem;
+    font-size:1rem;
+    border:none;
+    cursor:pointer;
+      border: 1px orangered solid
+}
+.menu-card{
+    border:1px red solid;
+  
+    width:280px;
+    display:flex;
+    align-items:center;
+    flex-direction:column;
+    position:relative;
+    text-align:center;
+    border-radius:10px;
+  
+}
+.about-container{
+    display:flex;
+    align-items:center;
+    flex-direction:column;
+    gap:2rem;
+}
+.about-img{
+    width:100%;
+    height:400px;
+    position:relative;
+  
+}
+.aboutImg-1{
+width:300px;
+
+top:0;
+left:0;
+}
+.aboutImg-2{
+    height:250px;
+    right:0;
+   
+    top:50px;
+}
+.aboutImg-3{
+    width:280px;
+    bottom:30px;
+}
+.aboutImg-4{
+    width:300px;
+    bottom:0;
+    right:0;
+}
+}
