@@ -119,6 +119,7 @@ section{
     align-items:center;
     justify-content:space-between;
     gap:2rem;
+    flex-wrap:wrap;
 }
 .menu-card{
     border:1px orangered solid;
@@ -333,15 +334,11 @@ footer .icons a:hover i{
       border: 1px orangered solid
 }
 .menu-card{
-    border:1px red solid;
   
-    width:280px;
-    display:flex;
-    align-items:center;
-    flex-direction:column;
-    position:relative;
-    text-align:center;
-    border-radius:10px;
+  
+    width:270px;
+    
+    margin-bottom:3rem;
   
 }
 .about-container{
@@ -376,5 +373,74 @@ left:0;
     width:300px;
     bottom:0;
     right:0;
+}
+form{
+    justify-self:center;
+    width:70%;
+    text-align:center;
+  
+   
+}
+}
+
+@media screen and (max-width:600px){
+   
+    .home p{
+    
+      font-size: 1.5em;
+      font-weight:700;
+    padding: 1.5rem 0;
+}
+.home h1{
+    font-size:1.7rem;
+}
+}
+@media screen and (max-width:480px){
+
+    .header{
+
+   padding-left:3px;
+    
+}
+section{
+  padding:  3rem 1rem;
+}
+.home{
+  
+     padding: 10rem 3rem;
+   
+}
+.section-title{
+    
+    font-size:1.5rem;
+}
+.menu-card{
+   
+    width:90%;
+   
+ 
+}
+.menu-container{
+  
+    gap:5rem;
+   
+}
+
+.aboutImg-2{
+    height:150px;
+    
+}
+.aboutImg-3{
+    width:180px;
+   
+}
+.aboutImg-4{
+    width:200px;
+   
+}
+.aboutImg-1{
+width:200px;
+
+
 }
 }
